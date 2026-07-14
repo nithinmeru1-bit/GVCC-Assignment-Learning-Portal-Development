@@ -1,0 +1,17 @@
+{
+  "name": "gvcc-learning-portal",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev:open",
+    "dev:open": "node scripts/dev-open.mjs",
+    "start": "npm run start -w server & npm run start -w client",
+    "lint": "npm run lint -w client && npm run lint -w server",
+    "lint:client": "npm run lint -w client",
+    "lint:server": "npm run lint -w server"
+  }
+}
+
